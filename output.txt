@@ -1,0 +1,4 @@
+Invoice_ID → Invoice_ID is a unique identifier for each customer.
+Vendor_Name → Vendor name is a unique identifier for each customer.
+Amount → Column: Amount  The amount of items purchased.
+Payment_Date → Payment_date is the date the payment was made.
